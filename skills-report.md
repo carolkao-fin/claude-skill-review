@@ -236,6 +236,7 @@
 |------|------|
 | `/anthropic-skills:ai-weekly-digest` | （無說明） |
 | `/anthropic-skills:algorithmic-art` | （無說明） |
+| `/anthropic-skills:artifact-emulator` | （無說明） |
 | `/anthropic-skills:brand-guidelines` | （無說明） |
 | `/anthropic-skills:built-in-browser` | （無說明） |
 | `/anthropic-skills:canvas-design` | （無說明） |

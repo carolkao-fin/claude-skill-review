@@ -4,6 +4,7 @@
 |-----------|-------|------|---------|
 | `/anthropic-skills:ai-weekly-digest` | `anthropic-skills/ai-weekly-digest/` | 平台內建 | （官方未提供說明） |
 | `/anthropic-skills:algorithmic-art` | `anthropic-skills/algorithmic-art/` | 平台內建 | （官方未提供說明） |
+| `/anthropic-skills:artifact-emulator` | `anthropic-skills/artifact-emulator/` | 平台內建 | （官方未提供說明） |
 | `/anthropic-skills:brand-guidelines` | `anthropic-skills/brand-guidelines/` | 平台內建 | （官方未提供說明） |
 | `/anthropic-skills:built-in-browser` | `anthropic-skills/built-in-browser/` | 平台內建 | （官方未提供說明） |
 | `/anthropic-skills:canvas-design` | `anthropic-skills/canvas-design/` | 平台內建 | （官方未提供說明） |
