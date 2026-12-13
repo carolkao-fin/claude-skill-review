@@ -4,6 +4,7 @@
 |-----------|-------|------|---------|
 | `/anthropic-skills:ai-weekly-digest` | `anthropic-skills/ai-weekly-digest/` | 平台內建 | （官方未提供說明） |
 | `/anthropic-skills:algorithmic-art` | `anthropic-skills/algorithmic-art/` | 平台內建 | （官方未提供說明） |
+| `/anthropic-skills:artifact-emulator` | `anthropic-skills/artifact-emulator/` | 平台內建 | 查看已製作的頁面 artifact、投影片或設計畫布的實際呈現 |
 | `/anthropic-skills:brand-guidelines` | `anthropic-skills/brand-guidelines/` | 平台內建 | （官方未提供說明） |
 | `/anthropic-skills:built-in-browser` | `anthropic-skills/built-in-browser/` | 平台內建 | （官方未提供說明） |
 | `/anthropic-skills:canvas-design` | `anthropic-skills/canvas-design/` | 平台內建 | （官方未提供說明） |
@@ -34,6 +35,7 @@
 | `/anthropic-skills:policy-calc-writer` | `anthropic-skills/policy-calc-writer/` | 平台內建 | （官方未提供說明） |
 | `/anthropic-skills:policy-style-writer` | `anthropic-skills/policy-style-writer/` | 平台內建 | （官方未提供說明） |
 | `/anthropic-skills:pptx` | `anthropic-skills/pptx/` | 平台內建 | （官方未提供說明） |
+| `/anthropic-skills:report-checker` | `anthropic-skills/report-checker/` | 平台內建 | 報告格式與誤植檢查：檢查 Word 報告格式是否符合範例、內文與表格及… |
 | `/anthropic-skills:sdgs-netzero-analyzer` | `anthropic-skills/sdgs-netzero-analyzer/` | 平台內建 | （官方未提供說明） |
 | `/anthropic-skills:si-platform-health-check` | `anthropic-skills/si-platform-health-check/` | 平台內建 | （官方未提供說明） |
 | `/anthropic-skills:skill-creator` | `anthropic-skills/skill-creator/` | 平台內建 | （官方未提供說明） |

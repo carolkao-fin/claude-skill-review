@@ -1,6 +1,6 @@
 # Claude Skills 週報
 
-> 更新日期：2026-11-08
+> 更新日期：2026-12-13
 
 ## Skills 完整清單
 
@@ -236,6 +236,7 @@
 |------|------|
 | `/anthropic-skills:ai-weekly-digest` | （無說明） |
 | `/anthropic-skills:algorithmic-art` | （無說明） |
+| `/anthropic-skills:artifact-emulator` | 查看已製作的頁面 artifact、投影片或設計畫布的實際呈現 |
 | `/anthropic-skills:brand-guidelines` | （無說明） |
 | `/anthropic-skills:built-in-browser` | （無說明） |
 | `/anthropic-skills:canvas-design` | （無說明） |
@@ -266,6 +267,7 @@
 | `/anthropic-skills:policy-calc-writer` | （無說明） |
 | `/anthropic-skills:policy-style-writer` | （無說明） |
 | `/anthropic-skills:pptx` | （無說明） |
+| `/anthropic-skills:report-checker` | 報告格式與誤植檢查：檢查 Word 報告格式是否符合範例、內文與表格及… |
 | `/anthropic-skills:sdgs-netzero-analyzer` | （無說明） |
 | `/anthropic-skills:si-platform-health-check` | （無說明） |
 | `/anthropic-skills:skill-creator` | （無說明） |
