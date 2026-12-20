@@ -4,6 +4,7 @@
 |-----------|-------|------|---------|
 | `/anthropic-skills:ai-weekly-digest` | `anthropic-skills/ai-weekly-digest/` | 平台內建 | （官方未提供說明） |
 | `/anthropic-skills:algorithmic-art` | `anthropic-skills/algorithmic-art/` | 平台內建 | （官方未提供說明） |
+| `/anthropic-skills:android-widget-builder` | `anthropic-skills/android-widget-builder/` | 平台內建 | 製作、修改或修復 Claude app 的 Android 主畫面小工具 |
 | `/anthropic-skills:artifact-emulator` | `anthropic-skills/artifact-emulator/` | 平台內建 | 查看已製作的頁面 artifact、投影片或設計畫布的實際呈現 |
 | `/anthropic-skills:brand-guidelines` | `anthropic-skills/brand-guidelines/` | 平台內建 | （官方未提供說明） |
 | `/anthropic-skills:built-in-browser` | `anthropic-skills/built-in-browser/` | 平台內建 | （官方未提供說明） |
@@ -25,6 +26,7 @@
 | `/anthropic-skills:humanize-zh-draft` | `anthropic-skills/humanize-zh-draft/` | 平台內建 | （官方未提供說明） |
 | `/anthropic-skills:import-memory` | `anthropic-skills/import-memory/` | 平台內建 | （官方未提供說明） |
 | `/anthropic-skills:internal-comms` | `anthropic-skills/internal-comms/` | 平台內建 | （官方未提供說明） |
+| `/anthropic-skills:iphone-widget-builder` | `anthropic-skills/iphone-widget-builder/` | 平台內建 | 製作 Claude app 的 iPhone 主畫面或鎖定畫面小工具 |
 | `/anthropic-skills:learn` | `anthropic-skills/learn/` | 平台內建 | （官方未提供說明） |
 | `/anthropic-skills:mcp-builder` | `anthropic-skills/mcp-builder/` | 平台內建 | （官方未提供說明） |
 | `/anthropic-skills:meeting-minutes-translator` | `anthropic-skills/meeting-minutes-translator/` | 平台內建 | （官方未提供說明） |
